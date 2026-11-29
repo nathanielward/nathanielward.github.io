@@ -1,6 +1,6 @@
 ---
 title: Markets are how we learn
-date: 2026-12-01 07:00:00 -04:00
+date: 2026-11-29 13:30:00 -04:00
 author: Nathaniel Ward
 layout: post
 ---
