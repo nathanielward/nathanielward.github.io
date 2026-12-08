@@ -17,11 +17,7 @@ There was a small risk of rain in New York. At the same time, I had all my belon
 
 Many people would have advised bringing it anyway. Better safe than sorry!
 
-But the costs multiply when we play it safe across our professional and personal lives.
-
-It’s not just a heavier pack as I wander Manhattan.
-
-It’s the job not taken, or the date not gone on.
+But the costs multiply when we play it safe across our professional and personal lives. Think the job not taken, or the date not gone on.
 
 We can give a lot of thought to what might go wrong if we take a chance. But maybe we should give more thought to what we’d miss out on if we don’t.
 
