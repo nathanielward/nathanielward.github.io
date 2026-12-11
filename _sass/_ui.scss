@@ -63,7 +63,7 @@ body{
   text-rendering: optimizeLegibility;
 
   text-align: left;
-  hyphens: auto;
+  hyphens: manual;
   text-size-adjust: 100%;
 }
 
@@ -177,6 +177,7 @@ p, li{
   margin: 0 0 var(--rh-2) 0;
   font-weight: 400;
   font-style: normal;
+  text-wrap: pretty;
 }
 
 h1 + p,
