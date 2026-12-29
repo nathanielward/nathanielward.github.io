@@ -6,7 +6,7 @@ layout: page
 
 *Why do people behave the way they do? What drives human action, what doesn't, and why? And what are the implications for a free society?*
 
-These questions have shaped how I see the world — and this site is where I keep coming back to them, across marketing, economics, culture, technology, and wherever else the thread leads.
+These questions have shaped how I see the world — and this unruled notebook is where I keep coming back to them, across marketing, economics, culture, technology, and wherever else the thread leads.
 
 I've spent more than twenty years trying to understand what moves people to act. First in direct marketing, learning what actually persuades donors at scale. Then in major gift fundraising, working to inspire some of the country's most successful philanthropists to give at the highest levels. The work turned out to be a surprisingly good education in human nature.
 
