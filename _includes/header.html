@@ -1,5 +1,10 @@
 {% if page.url == "/" %}
-				<header>
-					<p class="unsupervised">Nathaniel Ward</p>
-				</header>
+  <header class="site-masthead">
+    <span class="site-masthead__author">
+      {{ site.author }}’s
+    </span>
+    <span class="site-masthead__title">
+      {{ site.short_title }}
+    </span>
+  </header>
 {% endif %}

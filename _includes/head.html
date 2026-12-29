@@ -3,8 +3,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>{% if page.title %}{{ page.title }} &middot; {% endif %}Nathaniel Ward</title>
-<meta name="author" content="Nathaniel Ward">
+{% capture document_title %}{% if page.title %}{{ page.title }} · {{ site.short_title }}{% else %}{{ site.title }}{% endif %}{% endcapture %}
+<title>{{ document_title | escape }}</title>
+<meta name="author" content="{{ site.author | escape }}">
 
 <meta name="theme-color" content="#f7f4ee">
 
@@ -24,9 +25,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
     
-{% if page.title %}
-    <meta property="og:title" content="{{ page.title }} · Nathaniel Ward" />
-{% endif %}
+<meta property="og:title" content="{{ document_title | escape }}">
+<meta property="og:site_name" content="{{ site.title | escape }}">
 {% if page.excerpt %}
 	<meta name="description" content="{{ page.excerpt| strip_html }}">
 	<meta property="og:description" content="{{ page.excerpt| strip_html }}" />
@@ -38,7 +38,7 @@
 <meta name="keywords" content="{{ page.tags }}">
 {% endif %}
 
-	<link rel="alternate" type="application/rss+xml" title="Nathaniel Ward" href="{{ '/feed.xml' | absolute_url }}">
+	<link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | absolute_url }}">
 
 	<link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
 	<link rel="me" href="https://micro.blog/nathanielward" />
