@@ -25,7 +25,7 @@ Hoover “slashed spending”? Um–no. He was hardly a model of fiscal restrain
 <small>Federal spending, 1929 (last Coolidge budget) to 1933 (last Hoover budget)</small>
 
 | Year | [Federal spending ($ billions)](http://www.usgovernmentspending.com/) |
-| --- | --- |
+| --- | ---: |
 | 1929 | $3.8 |
 | 1930 | $4.0 |
 | 1931 | $4.1 |
@@ -39,12 +39,12 @@ Krugman’s not wrong on one thing: Hoover sure did raise tax rates on income.
 <small>Federal tax revenue, 1929 (last Coolidge budget) to 1933 (last Hoover budget)</small>
 
 | Year | [Revenue from taxes ($ billions)](http://www.usgovernmentspending.com/) | [Top tax rate](http://www.truthandpolitics.org/top-rates.php) |
-| --- | --- | --- |
+| --- | ---: | ---: |
 | 1929 | $4.2 | 24% |
-| 1930 | $4.2 | 25 |
-| 1931 | $3.4 | 25 |
-| 1932 | $2.5 | 63 |
-| 1933 | $3.0 | 63 |
+| 1930 | $4.2 | 25% |
+| 1931 | $3.4 | 25% |
+| 1932 | $2.5 | 63% |
+| 1933 | $3.0 | 63% |
 
 Nominal tax revenues collapsed even with Hoover’s higher tax rates (by today’s progressive definition, that means that from 1931 to 1932 he enacted a 25% tax cut). Even with the 160% higher rates, the percent of GDP taken increased just 25%, from 4% to 5% of GDP. Could there be a link between higher tax rates and reduced economic activity and reduced revenue?
 
