@@ -1,12 +1,60 @@
 @charset "utf-8";
 
 /* Typography-forward refresh:
-   - Serif body and headings: Source Serif 4 → Georgia → serif
-   - Sans accent: Inter for meta, navigation, tables, markers
+   - Serif body and headings: Unruled Serif (Source Serif 4) → Georgia → serif
+   - Sans accent: Unruled Sans (Inter) for meta, navigation, tables, markers
    - Notebook-like hierarchy: headings as signposts, not billboards
    - Warm paper background, slate-blue accent
    - Dark-mode aware
 */
+
+@font-face {
+  font-family: "Unruled Serif";
+  src: url("/fonts/unruled/unruled-serif-regular.v1.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Unruled Serif";
+  src: url("/fonts/unruled/unruled-serif-semibold.v1.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Unruled Serif";
+  src: url("/fonts/unruled/unruled-serif-bold.v1.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Unruled Serif";
+  src: url("/fonts/unruled/unruled-serif-italic.v1.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Unruled Serif";
+  src: url("/fonts/unruled/unruled-serif-bolditalic.v1.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Unruled Sans";
+  src: url("/fonts/unruled/unruled-sans-variable.v1.woff2") format("woff2");
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root{
   color-scheme: light dark;
@@ -26,10 +74,10 @@
   --rh-3: calc(var(--text-size) * 1.6);
   --rh-4: calc(var(--text-size) * 2.5);
 
-  --sans: "Inter", -apple-system, BlinkMacSystemFont,
+  --sans: "Unruled Sans", -apple-system, BlinkMacSystemFont,
           "Segoe UI", Roboto, Arial, sans-serif;
 
-  --serif: "Source Serif 4", Georgia, serif;
+  --serif: "Unruled Serif", Georgia, serif;
 
   --c-bg: #f7f4ee;
   --c-text: #495052;
